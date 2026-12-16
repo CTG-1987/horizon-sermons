@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ctg-1987.github.io/horizon-sermons/sitemap.xml
