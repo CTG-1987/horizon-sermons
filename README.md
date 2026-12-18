@@ -2,9 +2,9 @@
 
 Sermon **metadata** archive for the Horizon Network of the Alliance of Reformed Churches (ARC): 7 churches in northwest Iowa.
 
-- Live site: https://ctg-1987.github.io/horizon-sermons/
+- Live site: https://reformedsermonarchive.org/horizon-sermons/
 - Repo: https://github.com/CTG-1987/horizon-sermons (GitHub Pages, branch `main`, root)
-- Sister sites: [Harvest Network Sermons (ARC)](https://ctg-1987.github.io/harvest-sermons/) · [Catalyst Network Sermons (ARC)](https://ctg-1987.github.io/catalyst-sermons/)
+- Sister sites: [Harvest Network Sermons (ARC)](https://reformedsermonarchive.org/harvest-sermons/) · [Catalyst Network Sermons (ARC)](https://reformedsermonarchive.org/catalyst-sermons/)
 
 What is listed: title, date, preacher, scripture, link, short description and church, only as each church publishes them
 (blank when the source doesn't say). Source: the public YouTube channels each church links from its website, read through the

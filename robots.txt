@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ctg-1987.github.io/horizon-sermons/sitemap.xml
+Sitemap: https://reformedsermonarchive.org/horizon-sermons/sitemap.xml

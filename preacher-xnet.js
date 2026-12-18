@@ -1,6 +1,6 @@
 /* Cross-network preacher links (flag link_preachers_cross_network). Adds "Also on <other network> (N sermons)" on a preacher's section of preachers.html. */
 (function(){
-var X={"greg-alderman":[["Harvest Sermons",2,"https://ctg-1987.github.io/harvest-sermons/preachers.html#greg-alderman"],["Catalyst Sermons",2,"https://ctg-1987.github.io/catalyst-sermons/preachers.html#greg-alderman"],["Pacific Northwest Sermons",2,"https://ctg-1987.github.io/pacific-northwest-sermons/preachers.html#greg-alderman"],["Grow Sermons",3,"https://ctg-1987.github.io/grow-sermons/preachers.html#greg-alderman"]]};
+var X={"greg-alderman":[["Harvest Sermons",2,"https://reformedsermonarchive.org/harvest-sermons/preachers.html#greg-alderman"],["Catalyst Sermons",2,"https://reformedsermonarchive.org/catalyst-sermons/preachers.html#greg-alderman"],["Pacific Northwest Sermons",2,"https://reformedsermonarchive.org/pacific-northwest-sermons/preachers.html#greg-alderman"],["Grow Sermons",3,"https://reformedsermonarchive.org/grow-sermons/preachers.html#greg-alderman"]]};
 if(!/preachers\.html$/.test(location.pathname))return;
 function slugAt(){try{return decodeURIComponent((location.hash||'').replace(/^#/,''));}catch(e){return '';}}
 function put(){var s=slugAt(),x=X[s],v=document.getElementById('view');if(!v)return;var old=v.querySelector('p.xnet');
